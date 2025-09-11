@@ -12,3 +12,4 @@ C:\Users\Matvey\RiderProjects\calendar\Calendar\obj\Debug\net9.0\refint\Calendar
 C:\Users\Matvey\RiderProjects\calendar\Calendar\obj\Debug\net9.0\Calendar.pdb
 C:\Users\Matvey\RiderProjects\calendar\Calendar\obj\Debug\net9.0\Calendar.genruntimeconfig.cache
 C:\Users\Matvey\RiderProjects\calendar\Calendar\obj\Debug\net9.0\ref\Calendar.dll
+C:\Users\Matvey\RiderProjects\calendar\Calendar\obj\Debug\net9.0\Calendar.sourcelink.json
